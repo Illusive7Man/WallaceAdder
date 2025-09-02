@@ -1,0 +1,29 @@
+Command line:
+   stimulus_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  49443
+
+Sat Nov 16 21:16:27 2019
+
+
+ Elaboration Time: 0.078125 sec
+
+ Current Memory Usage: 4694.59 Meg
+
+ Total Signals          : 15
+ Total Nets             : 539
+ Total Signal Drivers   : 7
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 10
+ Total Traceable Variables  : 23
+ Total Scalar Nets and Variables : 2170
+Total Line Count : 737
+
+ Total Simulation Time: 0.09375 sec
+
+ Current Memory Usage: 4694.61 Meg
+
+Sat Nov 16 23:42:59 2019
+
